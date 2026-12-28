@@ -5,6 +5,8 @@ from app.database import Base, engine
 from app.models.agent import Agent
 from app.api.agents import router as agents_router
 from app.api.discovery import router as discovery_router
+from app.models.task import Task
+from app.api.tasks import router as tasks_router
 
 # Create database tables
 Base.metadata.create_all(bind=engine)
@@ -19,6 +21,7 @@ app = FastAPI(
 # Register API routes
 app.include_router(agents_router)
 app.include_router(discovery_router)
+app.include_router(tasks_router)
 
 
 @app.get("/")
