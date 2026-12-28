@@ -1,0 +1,28 @@
+
+# Environment secrets
+.env
+**/.env
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Node
+node_modules/
+dist/
+
+# Docker and editor
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
